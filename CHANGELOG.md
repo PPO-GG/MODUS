@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.38.1](https://github.com/PPO-GG/MODUS/compare/modus-v1.38.0...modus-v1.38.1) (2026-12-09)
+
+
+### 🐛 Bug Fixes
+
+* patch dependencies flagged by Dependabot security alerts ([#157](https://github.com/PPO-GG/MODUS/issues/157)) ([52e8633](https://github.com/PPO-GG/MODUS/commit/52e8633850b51f9f2c99b58fdc59cde7f9c547e6))
+
 ## [1.38.0](https://github.com/PPO-GG/MODUS/compare/modus-v1.37.1...modus-v1.38.0) (2026-11-28)
 
 
