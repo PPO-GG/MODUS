@@ -652,7 +652,7 @@ pnpm run licenses:generate
 - **whatwg-url** `5.0.0` — Sebastian Mayr ([source](https://github.com/jsdom/whatwg-url#readme))
 - **wheel-gestures** `2.2.48` — Felix Leupold ([source](https://github.com/xiel/wheel-gestures#readme))
 - **wrap-ansi** `9.0.2` — Sindre Sorhus ([source](https://github.com/chalk/wrap-ansi#readme))
-- **ws** `8.21.1, 8.22.0` — Einar Otto Stangvik ([source](https://github.com/websockets/ws))
+- **ws** `8.22.0, 8.23.0` — Einar Otto Stangvik ([source](https://github.com/websockets/ws))
 - **wsl-utils** `0.3.1` — Sindre Sorhus ([source](https://github.com/sindresorhus/wsl-utils#readme))
 - **xml-naming** `0.3.0` — Amit Gupta ([source](https://github.com/NaturalIntelligence/xml-naming#readme))
 - **xtend** `4.0.2` — Raynos ([source](https://github.com/Raynos/xtend))
