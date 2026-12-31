@@ -1,7 +1,7 @@
 # Third-Party Licenses
 
 MODUS is licensed under the MIT License (see [LICENSE](./LICENSE)). It depends on
-818 third-party packages, which are distributed under their own licenses. This
+817 third-party packages, which are distributed under their own licenses. This
 file is generated from production dependencies across the pnpm workspace (`bot`, `web`,
 `packages/db`) via `pnpm licenses list --prod --json`.
 
@@ -10,7 +10,7 @@ Regenerate with:
 pnpm run licenses:generate
 ```
 
-## MIT (653)
+## MIT (652)
 
 - **@adonisjs/hash** `9.1.1` — Harminder Virk ([source](https://github.com/adonisjs/hash#readme))
 - **@alloc/quick-lru** `5.2.0` — Sindre Sorhus ([source](https://github.com/sindresorhus/quick-lru#readme))
@@ -53,7 +53,7 @@ pnpm run licenses:generate
 - **@discordjs/opus** `0.10.0` — iCrawl ([source](https://github.com/discordjs/opus#readme))
 - **@dxup/nuxt** `0.5.11` — KazariEX ([source](https://github.com/KazariEX/dxup#readme))
 - **@dxup/unimport** `0.1.2` — KazariEX ([source](https://github.com/KazariEX/dxup#readme))
-- **@esbuild/win32-x64** `0.28.1` ([source](https://github.com/evanw/esbuild#readme))
+- **@esbuild/linux-x64** `0.28.1` ([source](https://github.com/evanw/esbuild#readme))
 - **@fingerprintjs/botd** `2.0.0` — FingerprintJS, Inc ([source](https://fingerprintjs.github.io/BotD/))
 - **@floating-ui/core** `1.8.0` — atomiks ([source](https://floating-ui.com))
 - **@floating-ui/dom** `1.8.0` — atomiks ([source](https://floating-ui.com))
@@ -71,7 +71,8 @@ pnpm run licenses:generate
 - **@jridgewell/sourcemap-codec** `1.6.0` — Justin Ridgewell ([source](https://github.com/jridgewell/sourcemaps/tree/main/packages/sourcemap-codec))
 - **@jridgewell/trace-mapping** `0.3.31` — Justin Ridgewell ([source](https://github.com/jridgewell/sourcemaps/tree/main/packages/trace-mapping))
 - **@napi-rs/canvas** `0.1.100` ([source](https://github.com/Brooooooklyn/canvas#readme))
-- **@napi-rs/canvas-win32-x64-msvc** `0.1.100` ([source](https://github.com/Brooooooklyn/canvas#readme))
+- **@napi-rs/canvas-linux-x64-gnu** `0.1.100` ([source](https://github.com/Brooooooklyn/canvas#readme))
+- **@napi-rs/lzma-linux-x64-gnu** `1.5.1` ([source](https://github.com/Brooooooklyn/lzma#readme))
 - **@nodable/entities** `3.1.0` — Amit Gupta ([source](https://github.com/nodable/val-parsers#readme))
 - **@nodelib/fs.scandir** `2.1.5` ([source](https://github.com/nodelib/nodelib/tree/master#readme))
 - **@nodelib/fs.stat** `2.0.5` ([source](https://github.com/nodelib/nodelib/tree/master#readme))
@@ -95,7 +96,7 @@ pnpm run licenses:generate
 - **@nuxtjs/color-mode** `4.2.0` ([source](https://github.com/nuxt-modules/color-mode#readme))
 - **@nuxtjs/robots** `6.2.3` — Harlan Wilton ([source](https://nuxtseo.com/robots))
 - **@nuxtjs/sitemap** `8.5.1` — Harlan Wilton ([source](https://github.com/nuxt-modules/sitemap#readme))
-- **@oxc-parser/binding-win32-x64-msvc** `0.151.0` — Boshen and oxc contributors ([source](https://oxc.rs/docs/guide/usage/parser))
+- **@oxc-parser/binding-linux-x64-gnu** `0.151.0` — Boshen and oxc contributors ([source](https://oxc.rs/docs/guide/usage/parser))
 - **@oxc-project/types** `0.151.0, 0.156.0, 0.160.0` — Boshen and oxc contributors ([source](https://oxc.rs))
 - **@parcel/watcher-wasm** `2.6.0` ([source](https://github.com/parcel-bundler/watcher#readme))
 - **@petamoriken/float16** `3.9.3` — Kenta Moriuchi ([source](https://github.com/petamoriken/float16))
@@ -108,7 +109,7 @@ pnpm run licenses:generate
 - **@poppinss/object-builder** `1.1.0` — Harminder Virk ([source](https://github.com/poppinss/object-builder#readme))
 - **@poppinss/string** `1.7.2` — Harminder Virk ([source](https://github.com/poppinss/string#readme))
 - **@poppinss/utils** `6.10.1` — Harminder Virk ([source](https://github.com/poppinss/utils#readme))
-- **@rolldown/binding-win32-x64-msvc** `1.2.19, 1.3.4` ([source](https://rolldown.rs/))
+- **@rolldown/binding-linux-x64-gnu** `1.2.19, 1.3.4` ([source](https://rolldown.rs/))
 - **@rolldown/pluginutils** `1.0.1` ([source](https://github.com/rolldown/plugins/tree/main/packages/pluginutils#readme))
 - **@rollup/plugin-alias** `6.0.0` — Johannes Stein ([source](https://github.com/rollup/plugins/tree/master/packages/alias#readme))
 - **@rollup/plugin-commonjs** `29.0.3` — Rich Harris ([source](https://github.com/rollup/plugins/tree/master/packages/commonjs/#readme))
@@ -118,8 +119,7 @@ pnpm run licenses:generate
 - **@rollup/plugin-replace** `6.0.3` — Rich Harris ([source](https://github.com/rollup/plugins/tree/master/packages/replace#readme))
 - **@rollup/plugin-terser** `1.0.0` — Peter Placzek ([source](https://github.com/rollup/plugins/tree/master/packages/terser#readme))
 - **@rollup/pluginutils** `5.4.0` — Rich Harris ([source](https://github.com/rollup/plugins/tree/master/packages/pluginutils#readme))
-- **@rollup/rollup-win32-x64-gnu** `4.62.4` — Lukas Taegert-Atkinson ([source](https://rollupjs.org/))
-- **@rollup/rollup-win32-x64-msvc** `4.62.4` — Lukas Taegert-Atkinson ([source](https://rollupjs.org/))
+- **@rollup/rollup-linux-x64-gnu** `4.62.4` — Lukas Taegert-Atkinson ([source](https://rollupjs.org/))
 - **@sapphire/async-queue** `1.5.5` — @sapphire ([source](https://github.com/sapphiredev/utilities/tree/main/packages/async-queue))
 - **@sapphire/shapeshift** `4.0.0` — @sapphire ([source](https://www.sapphirejs.dev))
 - **@sapphire/snowflake** `3.5.5` — @sapphire ([source](https://github.com/sapphiredev/utilities/tree/main/packages/snowflake))
@@ -127,13 +127,13 @@ pnpm run licenses:generate
 - **@sindresorhus/is** `7.2.0` — Sindre Sorhus ([source](https://github.com/sindresorhus/is#readme))
 - **@sindresorhus/merge-streams** `4.0.0` — Sindre Sorhus ([source](https://github.com/sindresorhus/merge-streams#readme))
 - **@snazzah/davey** `0.1.12` — Snazzah ([source](https://github.com/Snazzah/davey#readme))
-- **@snazzah/davey-win32-x64-msvc** `0.1.12` — Snazzah ([source](https://github.com/Snazzah/davey#readme))
+- **@snazzah/davey-linux-x64-gnu** `0.1.12` — Snazzah ([source](https://github.com/Snazzah/davey#readme))
 - **@stablelib/base64** `1.0.1` — Dmitry Chestnykh ([source](https://github.com/StableLib/stablelib/tree/master/packages/base64))
 - **@standard-schema/spec** `1.1.0` — Colin McDonnell ([source](https://standardschema.dev))
 - **@tailwindcss/node** `4.3.5` ([source](https://tailwindcss.com))
 - **@tailwindcss/oxide** `4.3.5` ([source](https://github.com/tailwindlabs/tailwindcss#readme))
+- **@tailwindcss/oxide-linux-x64-gnu** `4.3.5` ([source](https://github.com/tailwindlabs/tailwindcss#readme))
 - **@tailwindcss/oxide-wasm32-wasi** `4.3.5` ([source](https://github.com/tailwindlabs/tailwindcss#readme))
-- **@tailwindcss/oxide-win32-x64-msvc** `4.3.5` ([source](https://github.com/tailwindlabs/tailwindcss#readme))
 - **@tailwindcss/postcss** `4.3.5` ([source](https://tailwindcss.com))
 - **@tailwindcss/vite** `4.3.5` ([source](https://tailwindcss.com))
 - **@tanstack/table-core** `8.21.3` — Tanner Linsley ([source](https://tanstack.com/table))
@@ -443,7 +443,6 @@ pnpm run licenses:generate
 - **muggle-string** `0.4.1, 1.0.6` ([source](https://github.com/johnsoncodehk/muggle-string#readme))
 - **my-bad** `1.3.1` ([source](https://github.com/danielroe/my-bad#readme))
 - **nanoid** `3.3.18` — Andrey Sitnik ([source](https://github.com/ai/nanoid#readme))
-- **napi-windows-process-start-time** `0.1.0` ([source](https://github.com/sapphi-red/napi-windows-process-start-time#readme))
 - **nitropack** `2.13.4` ([source](https://github.com/nitrojs/nitro#readme))
 - **node-addon-api** `8.9.1` ([source](https://github.com/nodejs/node-addon-api))
 - **node-fetch** `2.7.0` — David Frank ([source](https://github.com/bitinn/node-fetch))
@@ -830,9 +829,9 @@ pnpm run licenses:generate
 ## MPL-2.0 (5)
 
 - **@resvg/resvg-js** `2.6.2` ([source](https://github.com/yisibl/resvg-js#readme))
-- **@resvg/resvg-js-win32-x64-msvc** `2.6.2` ([source](https://github.com/yisibl/resvg-js#readme))
+- **@resvg/resvg-js-linux-x64-gnu** `2.6.2` ([source](https://github.com/yisibl/resvg-js#readme))
 - **lightningcss** `1.33.0` ([source](https://github.com/parcel-bundler/lightningcss#readme))
-- **lightningcss-win32-x64-msvc** `1.33.0` ([source](https://github.com/parcel-bundler/lightningcss#readme))
+- **lightningcss-linux-x64-gnu** `1.33.0` ([source](https://github.com/parcel-bundler/lightningcss#readme))
 - **satori** `0.33.5` — Shu Ding ([source](https://github.com/vercel/satori#readme))
 
 ## CC0-1.0 (2)
