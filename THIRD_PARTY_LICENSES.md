@@ -1,7 +1,7 @@
 # Third-Party Licenses
 
 MODUS is licensed under the MIT License (see [LICENSE](./LICENSE)). It depends on
-817 third-party packages, which are distributed under their own licenses. This
+816 third-party packages, which are distributed under their own licenses. This
 file is generated from production dependencies across the pnpm workspace (`bot`, `web`,
 `packages/db`) via `pnpm licenses list --prod --json`.
 
@@ -90,7 +90,7 @@ pnpm run licenses:generate
 - **@nuxt/nitro-v3-server** `4.7.1` ([source](https://nuxt.com))
 - **@nuxt/schema** `4.7.1` ([source](https://nuxt.com))
 - **@nuxt/telemetry** `2.9.2` ([source](https://github.com/nuxt/telemetry#readme))
-- **@nuxt/ui** `4.13.1` ([source](https://ui.nuxt.com))
+- **@nuxt/ui** `4.13.3` ([source](https://ui.nuxt.com))
 - **@nuxt/vite-builder** `4.7.1` ([source](https://nuxt.com))
 - **@nuxt/vite-server** `4.7.1` ([source](https://nuxt.com))
 - **@nuxtjs/color-mode** `4.2.0` ([source](https://github.com/nuxt-modules/color-mode#readme))
@@ -269,7 +269,7 @@ pnpm run licenses:generate
 - **core-util-is** `1.0.3` — Isaac Z. Schlueter ([source](https://github.com/isaacs/core-util-is#readme))
 - **crc32-stream** `6.0.0` — Chris Talkington ([source](https://github.com/archiverjs/node-crc32-stream))
 - **croner** `10.0.1` — Hexagon ([source](https://croner.56k.guru))
-- **cross-spawn** `7.0.6` — André Cruz ([source](https://github.com/moxystudio/node-cross-spawn))
+- **cross-spawn** `7.1.2` — André Cruz ([source](https://github.com/moxystudio/node-cross-spawn))
 - **crossws** `0.3.5, 0.4.17` ([source](https://crossws.h3.dev))
 - **css-background-parser** `0.1.0` — Gilmore Davidson ([source](https://github.com/gilmoreorless/css-background-parser#readme))
 - **css-box-shadow** `1.0.0-3` — Brent Jackson
@@ -292,7 +292,7 @@ pnpm run licenses:generate
 - **devalue** `5.9.4` ([source](https://github.com/sveltejs/devalue#readme))
 - **devframe** `1.4.0` — Anthony Fu ([source](https://github.com/devframes/devframe#readme))
 - **discord-api-types** `0.38.52` — Vlad Frangu ([source](https://discord-api-types.dev))
-- **dom-serializer** `2.0.0` — Felix Boehm ([source](https://github.com/cheeriojs/dom-serializer#readme))
+- **dom-serializer** `3.2.0` — Felix Boehm ([source](https://github.com/cheeriojs/dom-serializer#readme))
 - **dot-prop** `10.2.0` — Sindre Sorhus ([source](https://github.com/sindresorhus/dot-prop#readme))
 - **duplexer** `0.1.2` — Raynos ([source](https://github.com/Raynos/duplexer))
 - **ee-first** `1.1.1` — Jonathan Ong ([source](https://github.com/jonathanong/ee-first#readme))
@@ -652,7 +652,7 @@ pnpm run licenses:generate
 - **whatwg-url** `5.0.0` — Sebastian Mayr ([source](https://github.com/jsdom/whatwg-url#readme))
 - **wheel-gestures** `2.2.48` — Felix Leupold ([source](https://github.com/xiel/wheel-gestures#readme))
 - **wrap-ansi** `9.0.2` — Sindre Sorhus ([source](https://github.com/chalk/wrap-ansi#readme))
-- **ws** `8.21.1, 8.22.0` — Einar Otto Stangvik ([source](https://github.com/websockets/ws))
+- **ws** `8.23.4` — Einar Otto Stangvik ([source](https://github.com/websockets/ws))
 - **wsl-utils** `0.3.1` — Sindre Sorhus ([source](https://github.com/sindresorhus/wsl-utils#readme))
 - **xml-naming** `0.3.0` — Amit Gupta ([source](https://github.com/NaturalIntelligence/xml-naming#readme))
 - **xtend** `4.0.2` — Raynos ([source](https://github.com/Raynos/xtend))
@@ -747,7 +747,7 @@ pnpm run licenses:generate
 - **anymatch** `3.1.3` — Elan Shanker ([source](https://github.com/micromatch/anymatch))
 - **aproba** `2.1.0` — Rebecca Turner ([source](https://github.com/iarna/aproba))
 - **are-we-there-yet** `2.0.0` — GitHub Inc. ([source](https://github.com/npm/are-we-there-yet))
-- **boolbase** `1.0.0` — Felix Boehm ([source](https://github.com/fb55/boolbase))
+- **boolbase** `2.0.0` — Felix Boehm ([source](https://github.com/fb55/boolbase))
 - **cliui** `9.0.1` — Ben Coe ([source](https://github.com/yargs/cliui#readme))
 - **color-support** `1.1.3` — Isaac Z. Schlueter ([source](https://github.com/isaacs/color-support#readme))
 - **console-control-strings** `1.1.0` — Rebecca Turner ([source](https://github.com/iarna/console-control-strings#readme))
@@ -774,7 +774,7 @@ pnpm run licenses:generate
 - **pg-int8** `1.0.1` ([source](https://github.com/charmander/pg-int8#readme))
 - **picocolors** `1.1.1` — Alexey Raspopov ([source](https://github.com/alexeyraspopov/picocolors#readme))
 - **rimraf** `3.0.2` — Isaac Z. Schlueter ([source](https://github.com/isaacs/rimraf#readme))
-- **semver** `6.3.1, 7.8.5` — GitHub Inc. ([source](https://github.com/npm/node-semver#readme))
+- **semver** `6.3.2, 7.8.6` — GitHub Inc. ([source](https://github.com/npm/node-semver#readme))
 - **set-blocking** `2.0.0` — Ben Coe ([source](https://github.com/yargs/set-blocking#readme))
 - **setprototypeof** `1.2.0` — Wes Todd ([source](https://github.com/wesleytodd/setprototypeof))
 - **signal-exit** `3.0.7, 4.1.0` — Ben Coe ([source](https://github.com/tapjs/signal-exit#readme))
@@ -803,28 +803,27 @@ pnpm run licenses:generate
 
 ## BSD-2-Clause (10)
 
-- **css-select** `6.0.0` — Felix Boehm ([source](https://github.com/fb55/css-select#readme))
-- **css-what** `7.0.0` — Felix Böhm ([source](https://github.com/fb55/css-what#readme))
-- **domelementtype** `2.3.0` — Felix Boehm ([source](https://github.com/fb55/domelementtype#readme))
-- **domhandler** `5.0.3` — Felix Boehm ([source](https://github.com/fb55/domhandler#readme))
-- **domutils** `3.2.2` — Felix Boehm ([source](https://github.com/fb55/domutils#readme))
+- **css-select** `7.0.0` — Felix Boehm ([source](https://github.com/fb55/css-select#readme))
+- **css-what** `8.1.0` — Felix Böhm ([source](https://github.com/fb55/css-what#readme))
+- **domelementtype** `3.0.0` — Felix Boehm ([source](https://github.com/fb55/domelementtype#readme))
+- **domhandler** `6.0.1` — Felix Boehm ([source](https://github.com/fb55/domhandler#readme))
+- **domutils** `4.1.2` — Felix Boehm ([source](https://github.com/fb55/domutils#readme))
 - **dotenv** `17.4.2` ([source](https://github.com/motdotla/dotenv#readme))
-- **entities** `4.5.0, 7.0.1` — Felix Boehm ([source](https://github.com/fb55/entities#readme))
-- **nth-check** `2.1.1` — Felix Boehm ([source](https://github.com/fb55/nth-check))
+- **entities** `7.0.1, 9.0.0` — Felix Boehm ([source](https://github.com/fb55/entities#readme))
+- **nth-check** `3.0.1` — Felix Boehm ([source](https://github.com/fb55/nth-check))
 - **terser** `5.51.4` — Mihai Bazon ([source](https://terser.org))
 - **webidl-conversions** `3.0.1` — Domenic Denicola ([source](https://github.com/jsdom/webidl-conversions#readme))
 
-## BlueOak-1.0.0 (9)
+## BlueOak-1.0.0 (8)
 
-- **@isaacs/nonrecursive-glob-match** `1.1.0`
-- **glob** `14.0.8` — Isaac Z. Schlueter ([source](https://github.com/isaacs/node-glob#readme))
+- **@isaacs/nonrecursive-glob-match** `1.1.14` ([source](https://github.com/isaacs/nonrecursive-glob-match#readme))
+- **glob** `15.0.20` — Isaac Z. Schlueter ([source](https://github.com/isaacs/node-glob#readme))
 - **isexe** `3.1.5, 4.0.0` — Isaac Z. Schlueter ([source](https://github.com/isaacs/isexe#readme))
 - **lru-cache** `11.5.4` — Isaac Z. Schlueter ([source](https://github.com/isaacs/node-lru-cache#readme))
-- **minimatch** `11.0.11` — Isaac Z. Schlueter ([source](https://github.com/isaacs/minimatch#readme))
-- **minipass** `7.1.3` — Isaac Z. Schlueter ([source](https://github.com/isaacs/minipass#readme))
-- **path-scurry** `3.0.3` — Isaac Z. Schlueter ([source](https://github.com/isaacs/path-scurry#readme))
+- **minimatch** `11.0.31` — Isaac Z. Schlueter ([source](https://github.com/isaacs/minimatch#readme))
+- **path-scurry** `4.1.8` — Isaac Z. Schlueter ([source](https://github.com/isaacs/path-scurry#readme))
 - **sax** `1.6.1` — Isaac Z. Schlueter ([source](https://github.com/isaacs/sax-js#readme))
-- **tar** `8.1.5` — Isaac Z. Schlueter ([source](https://github.com/isaacs/node-tar#readme))
+- **tar** `8.2.3` — Isaac Z. Schlueter ([source](https://github.com/isaacs/node-tar#readme))
 
 ## MPL-2.0 (5)
 
@@ -865,7 +864,7 @@ pnpm run licenses:generate
 
 ## (BSD-3-Clause OR GPL-2.0) (1)
 
-- **node-forge** `1.4.3` — Digital Bazaar, Inc. ([source](https://github.com/digitalbazaar/forge))
+- **node-forge** `1.6.0` — Digital Bazaar, Inc. ([source](https://github.com/digitalbazaar/forge))
 
 ## (MIT AND Zlib) (1)
 
