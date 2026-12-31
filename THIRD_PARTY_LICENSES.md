@@ -1,7 +1,7 @@
 # Third-Party Licenses
 
 MODUS is licensed under the MIT License (see [LICENSE](./LICENSE)). It depends on
-817 third-party packages, which are distributed under their own licenses. This
+818 third-party packages, which are distributed under their own licenses. This
 file is generated from production dependencies across the pnpm workspace (`bot`, `web`,
 `packages/db`) via `pnpm licenses list --prod --json`.
 
@@ -10,7 +10,7 @@ Regenerate with:
 pnpm run licenses:generate
 ```
 
-## MIT (652)
+## MIT (653)
 
 - **@adonisjs/hash** `9.1.1` — Harminder Virk ([source](https://github.com/adonisjs/hash#readme))
 - **@alloc/quick-lru** `5.2.0` — Sindre Sorhus ([source](https://github.com/sindresorhus/quick-lru#readme))
@@ -53,7 +53,7 @@ pnpm run licenses:generate
 - **@discordjs/opus** `0.10.0` — iCrawl ([source](https://github.com/discordjs/opus#readme))
 - **@dxup/nuxt** `0.5.11` — KazariEX ([source](https://github.com/KazariEX/dxup#readme))
 - **@dxup/unimport** `0.1.2` — KazariEX ([source](https://github.com/KazariEX/dxup#readme))
-- **@esbuild/linux-x64** `0.28.1` ([source](https://github.com/evanw/esbuild#readme))
+- **@esbuild/win32-x64** `0.28.1` ([source](https://github.com/evanw/esbuild#readme))
 - **@fingerprintjs/botd** `2.0.0` — FingerprintJS, Inc ([source](https://fingerprintjs.github.io/BotD/))
 - **@floating-ui/core** `1.8.0` — atomiks ([source](https://floating-ui.com))
 - **@floating-ui/dom** `1.8.0` — atomiks ([source](https://floating-ui.com))
@@ -71,8 +71,7 @@ pnpm run licenses:generate
 - **@jridgewell/sourcemap-codec** `1.6.0` — Justin Ridgewell ([source](https://github.com/jridgewell/sourcemaps/tree/main/packages/sourcemap-codec))
 - **@jridgewell/trace-mapping** `0.3.31` — Justin Ridgewell ([source](https://github.com/jridgewell/sourcemaps/tree/main/packages/trace-mapping))
 - **@napi-rs/canvas** `0.1.100` ([source](https://github.com/Brooooooklyn/canvas#readme))
-- **@napi-rs/canvas-linux-x64-gnu** `0.1.100` ([source](https://github.com/Brooooooklyn/canvas#readme))
-- **@napi-rs/lzma-linux-x64-gnu** `1.5.1` ([source](https://github.com/Brooooooklyn/lzma#readme))
+- **@napi-rs/canvas-win32-x64-msvc** `0.1.100` ([source](https://github.com/Brooooooklyn/canvas#readme))
 - **@nodable/entities** `3.1.0` — Amit Gupta ([source](https://github.com/nodable/val-parsers#readme))
 - **@nodelib/fs.scandir** `2.1.5` ([source](https://github.com/nodelib/nodelib/tree/master#readme))
 - **@nodelib/fs.stat** `2.0.5` ([source](https://github.com/nodelib/nodelib/tree/master#readme))
@@ -90,13 +89,13 @@ pnpm run licenses:generate
 - **@nuxt/nitro-v3-server** `4.7.1` ([source](https://nuxt.com))
 - **@nuxt/schema** `4.7.1` ([source](https://nuxt.com))
 - **@nuxt/telemetry** `2.9.2` ([source](https://github.com/nuxt/telemetry#readme))
-- **@nuxt/ui** `4.13.1` ([source](https://ui.nuxt.com))
+- **@nuxt/ui** `4.13.3` ([source](https://ui.nuxt.com))
 - **@nuxt/vite-builder** `4.7.1` ([source](https://nuxt.com))
 - **@nuxt/vite-server** `4.7.1` ([source](https://nuxt.com))
 - **@nuxtjs/color-mode** `4.2.0` ([source](https://github.com/nuxt-modules/color-mode#readme))
 - **@nuxtjs/robots** `6.2.3` — Harlan Wilton ([source](https://nuxtseo.com/robots))
 - **@nuxtjs/sitemap** `8.5.1` — Harlan Wilton ([source](https://github.com/nuxt-modules/sitemap#readme))
-- **@oxc-parser/binding-linux-x64-gnu** `0.151.0` — Boshen and oxc contributors ([source](https://oxc.rs/docs/guide/usage/parser))
+- **@oxc-parser/binding-win32-x64-msvc** `0.151.0` — Boshen and oxc contributors ([source](https://oxc.rs/docs/guide/usage/parser))
 - **@oxc-project/types** `0.151.0, 0.156.0, 0.160.0` — Boshen and oxc contributors ([source](https://oxc.rs))
 - **@parcel/watcher-wasm** `2.6.0` ([source](https://github.com/parcel-bundler/watcher#readme))
 - **@petamoriken/float16** `3.9.3` — Kenta Moriuchi ([source](https://github.com/petamoriken/float16))
@@ -109,7 +108,7 @@ pnpm run licenses:generate
 - **@poppinss/object-builder** `1.1.0` — Harminder Virk ([source](https://github.com/poppinss/object-builder#readme))
 - **@poppinss/string** `1.7.2` — Harminder Virk ([source](https://github.com/poppinss/string#readme))
 - **@poppinss/utils** `6.10.1` — Harminder Virk ([source](https://github.com/poppinss/utils#readme))
-- **@rolldown/binding-linux-x64-gnu** `1.2.19, 1.3.4` ([source](https://rolldown.rs/))
+- **@rolldown/binding-win32-x64-msvc** `1.2.19, 1.3.4` ([source](https://rolldown.rs/))
 - **@rolldown/pluginutils** `1.0.1` ([source](https://github.com/rolldown/plugins/tree/main/packages/pluginutils#readme))
 - **@rollup/plugin-alias** `6.0.0` — Johannes Stein ([source](https://github.com/rollup/plugins/tree/master/packages/alias#readme))
 - **@rollup/plugin-commonjs** `29.0.3` — Rich Harris ([source](https://github.com/rollup/plugins/tree/master/packages/commonjs/#readme))
@@ -119,7 +118,8 @@ pnpm run licenses:generate
 - **@rollup/plugin-replace** `6.0.3` — Rich Harris ([source](https://github.com/rollup/plugins/tree/master/packages/replace#readme))
 - **@rollup/plugin-terser** `1.0.0` — Peter Placzek ([source](https://github.com/rollup/plugins/tree/master/packages/terser#readme))
 - **@rollup/pluginutils** `5.4.0` — Rich Harris ([source](https://github.com/rollup/plugins/tree/master/packages/pluginutils#readme))
-- **@rollup/rollup-linux-x64-gnu** `4.62.4` — Lukas Taegert-Atkinson ([source](https://rollupjs.org/))
+- **@rollup/rollup-win32-x64-gnu** `4.62.4` — Lukas Taegert-Atkinson ([source](https://rollupjs.org/))
+- **@rollup/rollup-win32-x64-msvc** `4.62.4` — Lukas Taegert-Atkinson ([source](https://rollupjs.org/))
 - **@sapphire/async-queue** `1.5.5` — @sapphire ([source](https://github.com/sapphiredev/utilities/tree/main/packages/async-queue))
 - **@sapphire/shapeshift** `4.0.0` — @sapphire ([source](https://www.sapphirejs.dev))
 - **@sapphire/snowflake** `3.5.5` — @sapphire ([source](https://github.com/sapphiredev/utilities/tree/main/packages/snowflake))
@@ -127,13 +127,13 @@ pnpm run licenses:generate
 - **@sindresorhus/is** `7.2.0` — Sindre Sorhus ([source](https://github.com/sindresorhus/is#readme))
 - **@sindresorhus/merge-streams** `4.0.0` — Sindre Sorhus ([source](https://github.com/sindresorhus/merge-streams#readme))
 - **@snazzah/davey** `0.1.12` — Snazzah ([source](https://github.com/Snazzah/davey#readme))
-- **@snazzah/davey-linux-x64-gnu** `0.1.12` — Snazzah ([source](https://github.com/Snazzah/davey#readme))
+- **@snazzah/davey-win32-x64-msvc** `0.1.12` — Snazzah ([source](https://github.com/Snazzah/davey#readme))
 - **@stablelib/base64** `1.0.1` — Dmitry Chestnykh ([source](https://github.com/StableLib/stablelib/tree/master/packages/base64))
 - **@standard-schema/spec** `1.1.0` — Colin McDonnell ([source](https://standardschema.dev))
 - **@tailwindcss/node** `4.3.5` ([source](https://tailwindcss.com))
 - **@tailwindcss/oxide** `4.3.5` ([source](https://github.com/tailwindlabs/tailwindcss#readme))
-- **@tailwindcss/oxide-linux-x64-gnu** `4.3.5` ([source](https://github.com/tailwindlabs/tailwindcss#readme))
 - **@tailwindcss/oxide-wasm32-wasi** `4.3.5` ([source](https://github.com/tailwindlabs/tailwindcss#readme))
+- **@tailwindcss/oxide-win32-x64-msvc** `4.3.5` ([source](https://github.com/tailwindlabs/tailwindcss#readme))
 - **@tailwindcss/postcss** `4.3.5` ([source](https://tailwindcss.com))
 - **@tailwindcss/vite** `4.3.5` ([source](https://tailwindcss.com))
 - **@tanstack/table-core** `8.21.3` — Tanner Linsley ([source](https://tanstack.com/table))
@@ -269,7 +269,7 @@ pnpm run licenses:generate
 - **core-util-is** `1.0.3` — Isaac Z. Schlueter ([source](https://github.com/isaacs/core-util-is#readme))
 - **crc32-stream** `6.0.0` — Chris Talkington ([source](https://github.com/archiverjs/node-crc32-stream))
 - **croner** `10.0.1` — Hexagon ([source](https://croner.56k.guru))
-- **cross-spawn** `7.0.6` — André Cruz ([source](https://github.com/moxystudio/node-cross-spawn))
+- **cross-spawn** `7.1.2` — André Cruz ([source](https://github.com/moxystudio/node-cross-spawn))
 - **crossws** `0.3.5, 0.4.17` ([source](https://crossws.h3.dev))
 - **css-background-parser** `0.1.0` — Gilmore Davidson ([source](https://github.com/gilmoreorless/css-background-parser#readme))
 - **css-box-shadow** `1.0.0-3` — Brent Jackson
@@ -292,7 +292,7 @@ pnpm run licenses:generate
 - **devalue** `5.9.4` ([source](https://github.com/sveltejs/devalue#readme))
 - **devframe** `1.4.0` — Anthony Fu ([source](https://github.com/devframes/devframe#readme))
 - **discord-api-types** `0.38.52` — Vlad Frangu ([source](https://discord-api-types.dev))
-- **dom-serializer** `2.0.0` — Felix Boehm ([source](https://github.com/cheeriojs/dom-serializer#readme))
+- **dom-serializer** `3.2.0` — Felix Boehm ([source](https://github.com/cheeriojs/dom-serializer#readme))
 - **dot-prop** `10.2.0` — Sindre Sorhus ([source](https://github.com/sindresorhus/dot-prop#readme))
 - **duplexer** `0.1.2` — Raynos ([source](https://github.com/Raynos/duplexer))
 - **ee-first** `1.1.1` — Jonathan Ong ([source](https://github.com/jonathanong/ee-first#readme))
@@ -443,6 +443,7 @@ pnpm run licenses:generate
 - **muggle-string** `0.4.1, 1.0.6` ([source](https://github.com/johnsoncodehk/muggle-string#readme))
 - **my-bad** `1.3.1` ([source](https://github.com/danielroe/my-bad#readme))
 - **nanoid** `3.3.18` — Andrey Sitnik ([source](https://github.com/ai/nanoid#readme))
+- **napi-windows-process-start-time** `0.1.0` ([source](https://github.com/sapphi-red/napi-windows-process-start-time#readme))
 - **nitropack** `2.13.4` ([source](https://github.com/nitrojs/nitro#readme))
 - **node-addon-api** `8.9.1` ([source](https://github.com/nodejs/node-addon-api))
 - **node-fetch** `2.7.0` — David Frank ([source](https://github.com/bitinn/node-fetch))
@@ -652,7 +653,7 @@ pnpm run licenses:generate
 - **whatwg-url** `5.0.0` — Sebastian Mayr ([source](https://github.com/jsdom/whatwg-url#readme))
 - **wheel-gestures** `2.2.48` — Felix Leupold ([source](https://github.com/xiel/wheel-gestures#readme))
 - **wrap-ansi** `9.0.2` — Sindre Sorhus ([source](https://github.com/chalk/wrap-ansi#readme))
-- **ws** `8.21.1, 8.22.0` — Einar Otto Stangvik ([source](https://github.com/websockets/ws))
+- **ws** `8.23.4` — Einar Otto Stangvik ([source](https://github.com/websockets/ws))
 - **wsl-utils** `0.3.1` — Sindre Sorhus ([source](https://github.com/sindresorhus/wsl-utils#readme))
 - **xml-naming** `0.3.0` — Amit Gupta ([source](https://github.com/NaturalIntelligence/xml-naming#readme))
 - **xtend** `4.0.2` — Raynos ([source](https://github.com/Raynos/xtend))
@@ -747,7 +748,7 @@ pnpm run licenses:generate
 - **anymatch** `3.1.3` — Elan Shanker ([source](https://github.com/micromatch/anymatch))
 - **aproba** `2.1.0` — Rebecca Turner ([source](https://github.com/iarna/aproba))
 - **are-we-there-yet** `2.0.0` — GitHub Inc. ([source](https://github.com/npm/are-we-there-yet))
-- **boolbase** `1.0.0` — Felix Boehm ([source](https://github.com/fb55/boolbase))
+- **boolbase** `2.0.0` — Felix Boehm ([source](https://github.com/fb55/boolbase))
 - **cliui** `9.0.1` — Ben Coe ([source](https://github.com/yargs/cliui#readme))
 - **color-support** `1.1.3` — Isaac Z. Schlueter ([source](https://github.com/isaacs/color-support#readme))
 - **console-control-strings** `1.1.0` — Rebecca Turner ([source](https://github.com/iarna/console-control-strings#readme))
@@ -774,7 +775,7 @@ pnpm run licenses:generate
 - **pg-int8** `1.0.1` ([source](https://github.com/charmander/pg-int8#readme))
 - **picocolors** `1.1.1` — Alexey Raspopov ([source](https://github.com/alexeyraspopov/picocolors#readme))
 - **rimraf** `3.0.2` — Isaac Z. Schlueter ([source](https://github.com/isaacs/rimraf#readme))
-- **semver** `6.3.1, 7.8.5` — GitHub Inc. ([source](https://github.com/npm/node-semver#readme))
+- **semver** `6.3.2, 7.8.6` — GitHub Inc. ([source](https://github.com/npm/node-semver#readme))
 - **set-blocking** `2.0.0` — Ben Coe ([source](https://github.com/yargs/set-blocking#readme))
 - **setprototypeof** `1.2.0` — Wes Todd ([source](https://github.com/wesleytodd/setprototypeof))
 - **signal-exit** `3.0.7, 4.1.0` — Ben Coe ([source](https://github.com/tapjs/signal-exit#readme))
@@ -803,35 +804,35 @@ pnpm run licenses:generate
 
 ## BSD-2-Clause (10)
 
-- **css-select** `6.0.0` — Felix Boehm ([source](https://github.com/fb55/css-select#readme))
-- **css-what** `7.0.0` — Felix Böhm ([source](https://github.com/fb55/css-what#readme))
-- **domelementtype** `2.3.0` — Felix Boehm ([source](https://github.com/fb55/domelementtype#readme))
-- **domhandler** `5.0.3` — Felix Boehm ([source](https://github.com/fb55/domhandler#readme))
-- **domutils** `3.2.2` — Felix Boehm ([source](https://github.com/fb55/domutils#readme))
+- **css-select** `7.0.0` — Felix Boehm ([source](https://github.com/fb55/css-select#readme))
+- **css-what** `8.1.0` — Felix Böhm ([source](https://github.com/fb55/css-what#readme))
+- **domelementtype** `3.0.0` — Felix Boehm ([source](https://github.com/fb55/domelementtype#readme))
+- **domhandler** `6.0.1` — Felix Boehm ([source](https://github.com/fb55/domhandler#readme))
+- **domutils** `4.1.2` — Felix Boehm ([source](https://github.com/fb55/domutils#readme))
 - **dotenv** `17.4.2` ([source](https://github.com/motdotla/dotenv#readme))
-- **entities** `4.5.0, 7.0.1` — Felix Boehm ([source](https://github.com/fb55/entities#readme))
-- **nth-check** `2.1.1` — Felix Boehm ([source](https://github.com/fb55/nth-check))
+- **entities** `7.0.1, 9.0.0` — Felix Boehm ([source](https://github.com/fb55/entities#readme))
+- **nth-check** `3.0.1` — Felix Boehm ([source](https://github.com/fb55/nth-check))
 - **terser** `5.51.4` — Mihai Bazon ([source](https://terser.org))
 - **webidl-conversions** `3.0.1` — Domenic Denicola ([source](https://github.com/jsdom/webidl-conversions#readme))
 
 ## BlueOak-1.0.0 (9)
 
-- **@isaacs/nonrecursive-glob-match** `1.1.0`
+- **@isaacs/nonrecursive-glob-match** `1.1.14` ([source](https://github.com/isaacs/nonrecursive-glob-match#readme))
 - **glob** `14.0.8` — Isaac Z. Schlueter ([source](https://github.com/isaacs/node-glob#readme))
 - **isexe** `3.1.5, 4.0.0` — Isaac Z. Schlueter ([source](https://github.com/isaacs/isexe#readme))
 - **lru-cache** `11.5.4` — Isaac Z. Schlueter ([source](https://github.com/isaacs/node-lru-cache#readme))
-- **minimatch** `11.0.11` — Isaac Z. Schlueter ([source](https://github.com/isaacs/minimatch#readme))
+- **minimatch** `11.0.31` — Isaac Z. Schlueter ([source](https://github.com/isaacs/minimatch#readme))
 - **minipass** `7.1.3` — Isaac Z. Schlueter ([source](https://github.com/isaacs/minipass#readme))
 - **path-scurry** `3.0.3` — Isaac Z. Schlueter ([source](https://github.com/isaacs/path-scurry#readme))
 - **sax** `1.6.1` — Isaac Z. Schlueter ([source](https://github.com/isaacs/sax-js#readme))
-- **tar** `8.1.5` — Isaac Z. Schlueter ([source](https://github.com/isaacs/node-tar#readme))
+- **tar** `8.2.3` — Isaac Z. Schlueter ([source](https://github.com/isaacs/node-tar#readme))
 
 ## MPL-2.0 (5)
 
 - **@resvg/resvg-js** `2.6.2` ([source](https://github.com/yisibl/resvg-js#readme))
-- **@resvg/resvg-js-linux-x64-gnu** `2.6.2` ([source](https://github.com/yisibl/resvg-js#readme))
+- **@resvg/resvg-js-win32-x64-msvc** `2.6.2` ([source](https://github.com/yisibl/resvg-js#readme))
 - **lightningcss** `1.33.0` ([source](https://github.com/parcel-bundler/lightningcss#readme))
-- **lightningcss-linux-x64-gnu** `1.33.0` ([source](https://github.com/parcel-bundler/lightningcss#readme))
+- **lightningcss-win32-x64-msvc** `1.33.0` ([source](https://github.com/parcel-bundler/lightningcss#readme))
 - **satori** `0.33.5` — Shu Ding ([source](https://github.com/vercel/satori#readme))
 
 ## CC0-1.0 (2)
@@ -865,7 +866,7 @@ pnpm run licenses:generate
 
 ## (BSD-3-Clause OR GPL-2.0) (1)
 
-- **node-forge** `1.4.3` — Digital Bazaar, Inc. ([source](https://github.com/digitalbazaar/forge))
+- **node-forge** `1.6.0` — Digital Bazaar, Inc. ([source](https://github.com/digitalbazaar/forge))
 
 ## (MIT AND Zlib) (1)
 
