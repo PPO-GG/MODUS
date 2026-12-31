@@ -1,7 +1,7 @@
 # Third-Party Licenses
 
 MODUS is licensed under the MIT License (see [LICENSE](./LICENSE)). It depends on
-817 third-party packages, which are distributed under their own licenses. This
+816 third-party packages, which are distributed under their own licenses. This
 file is generated from production dependencies across the pnpm workspace (`bot`, `web`,
 `packages/db`) via `pnpm licenses list --prod --json`.
 
@@ -814,15 +814,14 @@ pnpm run licenses:generate
 - **terser** `5.51.4` — Mihai Bazon ([source](https://terser.org))
 - **webidl-conversions** `3.0.1` — Domenic Denicola ([source](https://github.com/jsdom/webidl-conversions#readme))
 
-## BlueOak-1.0.0 (9)
+## BlueOak-1.0.0 (8)
 
 - **@isaacs/nonrecursive-glob-match** `1.1.14` ([source](https://github.com/isaacs/nonrecursive-glob-match#readme))
-- **glob** `14.0.8` — Isaac Z. Schlueter ([source](https://github.com/isaacs/node-glob#readme))
+- **glob** `15.0.20` — Isaac Z. Schlueter ([source](https://github.com/isaacs/node-glob#readme))
 - **isexe** `3.1.5, 4.0.0` — Isaac Z. Schlueter ([source](https://github.com/isaacs/isexe#readme))
 - **lru-cache** `11.5.4` — Isaac Z. Schlueter ([source](https://github.com/isaacs/node-lru-cache#readme))
 - **minimatch** `11.0.31` — Isaac Z. Schlueter ([source](https://github.com/isaacs/minimatch#readme))
-- **minipass** `7.1.3` — Isaac Z. Schlueter ([source](https://github.com/isaacs/minipass#readme))
-- **path-scurry** `3.0.3` — Isaac Z. Schlueter ([source](https://github.com/isaacs/path-scurry#readme))
+- **path-scurry** `4.1.8` — Isaac Z. Schlueter ([source](https://github.com/isaacs/path-scurry#readme))
 - **sax** `1.6.1` — Isaac Z. Schlueter ([source](https://github.com/isaacs/sax-js#readme))
 - **tar** `8.2.3` — Isaac Z. Schlueter ([source](https://github.com/isaacs/node-tar#readme))
 

@@ -17,8 +17,8 @@ overrides:
   fast-xml-builder: '>=1.2.0'
   esbuild: '>=0.28.1'
   tar: ^8.1.9
-  glob@10: ^14.0.8
-  glob@13: ^14.0.8
+  glob@10: ^15.0.5
+  glob@13: ^15.0.5
   minimatch@10: ^11.0.25
   minimatch@11: ^11.0.25
   terser: ^5.51.4
